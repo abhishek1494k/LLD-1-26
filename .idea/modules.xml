@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/05-06 Library Management System (OOP Lab)/05-06 Library Management System.iml" filepath="$PROJECT_DIR$/05-06 Library Management System (OOP Lab)/05-06 Library Management System.iml" />
+      <module fileurl="file://$PROJECT_DIR$/07-10 Concurrency/07 Processes &amp; Threads/07 Processes and Threads.iml" filepath="$PROJECT_DIR$/07-10 Concurrency/07 Processes &amp; Threads/07 Processes and Threads.iml" />
+      <module fileurl="file://$PROJECT_DIR$/07-10 Concurrency/08 Executors &amp; Callables/08 Executors and Callables.iml" filepath="$PROJECT_DIR$/07-10 Concurrency/08 Executors &amp; Callables/08 Executors and Callables.iml" />
+      <module fileurl="file://$PROJECT_DIR$/07-10 Concurrency/09 Synchronization/09 Synchronization.iml" filepath="$PROJECT_DIR$/07-10 Concurrency/09 Synchronization/09 Synchronization.iml" />
+      <module fileurl="file://$PROJECT_DIR$/07-10 Concurrency/10 Semaphores/10 Semaphores.iml" filepath="$PROJECT_DIR$/07-10 Concurrency/10 Semaphores/10 Semaphores.iml" />
+      <module fileurl="file://$PROJECT_DIR$/11 Generics/11 Generics.iml" filepath="$PROJECT_DIR$/11 Generics/11 Generics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/12 Inventory Management (Generics &amp; Collections Lab)/12 Generics and Collections Lab.iml" filepath="$PROJECT_DIR$/12 Inventory Management (Generics &amp; Collections Lab)/12 Generics and Collections Lab.iml" />
+      <module fileurl="file://$PROJECT_DIR$/13 Lambdas &amp; Streams/13 Lambdas and Streams.iml" filepath="$PROJECT_DIR$/13 Lambdas &amp; Streams/13 Lambdas and Streams.iml" />
+      <module fileurl="file://$PROJECT_DIR$/14 Exception Handling/14 Exception Handling.iml" filepath="$PROJECT_DIR$/14 Exception Handling/14 Exception Handling.iml" />
+      <module fileurl="file://$PROJECT_DIR$/15 Contest 1 - Java, OOP &amp; Concurrency/15 Contest 1.iml" filepath="$PROJECT_DIR$/15 Contest 1 - Java, OOP &amp; Concurrency/15 Contest 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/16 Contest 3 (Practice)/16 Contest 3 Practice.iml" filepath="$PROJECT_DIR$/16 Contest 3 (Practice)/16 Contest 3 Practice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/InventoryManagementSystem/InventoryManagementSystem.iml" filepath="$PROJECT_DIR$/InventoryManagementSystem/InventoryManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LibraryManagementSystem/LibraryManagementSystem.iml" filepath="$PROJECT_DIR$/LibraryManagementSystem/LibraryManagementSystem.iml" />
+    </modules>
+  </component>
+</project>
